@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal Portfolio Mahasiswa Teknik Informatika — Software Development, Programming, dan Internet of Things (IoT)."
+  />
+  <title>Moh. Ubaidillah Rahman — Informatics Engineering Portfolio</title>
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--blue"></div>
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Beranda">
+        <span class="logo-bracket">&lt;</span>Azrya<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="navbar__links" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#contact" class="btn btn--sm btn--outline">Let's Talk</a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Navigasi Mobile">
+      <a href="#home" class="mobile-nav-link active">01. Home</a>
+      <a href="#about" class="mobile-nav-link">02. About Me</a>
+      <a href="#skills" class="mobile-nav-link">03. Technical Skills</a>
+      <a href="#projects" class="mobile-nav-link">04. Featured Projects</a>
+      <a href="#experience" class="mobile-nav-link">05. Experience &amp; Education</a>
+      <a href="#contact" class="mobile-nav-link">06. Contact Me</a>
+    </nav>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- 1. HERO / HOME SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <!-- <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>Available for Collaboration &amp; Internship</span>
+          </div> -->
+
+          <p class="hero__greeting font-mono">Hi, my name is</p>
+          <h1 class="hero__title">
+            Moh. Ubaidillah Rahman<span class="text-gradient">.</span>
+          </h1>
+
+          <div class="hero__role-wrapper">
+            <span class="hero__role-prefix font-mono">&gt;_</span>
+            <span id="typing-role" class="hero__role text-gradient">Software Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero__description">
+            Mahasiswa Teknik Informatika yang berfokus pada perancangan sistem perangkat lunak modern,
+            pemrograman web &amp; backend, serta integrasi perangkat keras <strong>Internet of Things (IoT)</strong>
+            untuk menciptakan solusi teknologi yang berdampak.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__socials">
+            <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/azrya" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="mailto:ubaidillahrahmann@gmail.com" class="social-icon" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual: Interactive Code Card -->
+        <div class="hero__visual reveal">
+          <div class="code-card glass-card">
+            <div class="code-card__header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+              </div>
+              <span class="code-card__filename font-mono">engineer_profile.py</span>
+            </div>
+            <pre class="code-card__body font-mono"><code><span class="tok-kw">class</span> <span class="tok-cls">InformaticsStudent</span>:
+    <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(<span class="tok-param">self</span>):
+        <span class="tok-param">self</span>.name = <span class="tok-str">"Moh. Ubaidillah Rahman"</span>
+        <span class="tok-param">self</span>.major = <span class="tok-str">"Teknik Informatika"</span>
+        <span class="tok-param">self</span>.interests = [
+            <span class="tok-str">"Software Development"</span>,
+            <span class="tok-str">"Programming"</span>,
+            <span class="tok-str">"Internet of Things"</span>
+        ]
+
+    <span class="tok-kw">def</span> <span class="tok-fn">build_solution</span>(<span class="tok-param">self</span>, problem):
+        <span class="tok-kw">return</span> <span class="tok-str">"Clean Code + Smart Systems"</span></code></pre>
+          </div>
+
+          <!-- Floating Domain Badges -->
+          <div class="floating-badge floating-badge--1 glass-card">
+            <span class="badge-dot badge-dot--blue"></span>
+            <span class="font-mono">Software Dev</span>
+          </div>
+          <div class="floating-badge floating-badge--2 glass-card">
+            <span class="badge-dot badge-dot--purple"></span>
+            <span class="font-mono">Programming</span>
+          </div>
+          <div class="floating-badge floating-badge--3 glass-card">
+            <span class="badge-dot badge-dot--cyan"></span>
+            <span class="font-mono">IoT Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Gulir ke bagian About Me">
+        <span class="scroll-indicator__mouse">
+          <span class="scroll-indicator__wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag font-mono">01. About Me</span>
+          <h2 class="section-title">Bridging Software &amp; Embedded Hardware</h2>
+        </div>
+
+        <div class="about__grid">
+          <!-- Profile Visual Card -->
+          <div class="about__media reveal">
+            <div class="profile-frame glass-card">
+              <div class="profile-frame__inner">
+                <!-- Placeholder Avatar SVG (mudah diganti dengan tag <img> foto asli Anda) -->
+                <img class="profile-avatar-svg" viewBox="0 0 240 260" fill="none"  aria-label="Ilustrasi Profil" src="azrya-profile.png">
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#3B82F6" />
+                      <stop offset="100%" stop-color="#8B5CF6" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="240" height="260" rx="16" fill="#0F1221" />
+                  <circle cx="120" cy="96" r="42" fill="url(#avatarGrad)" fill-opacity="0.22" stroke="url(#avatarGrad)" stroke-width="2" />
+                  <circle cx="120" cy="92" r="22" fill="url(#avatarGrad)" fill-opacity="0.65" />
+                  <path d="M56 218C56 182.654 84.6538 154 120 154C155.346 154 184 182.654 184 218" fill="url(#avatarGrad)" fill-opacity="0.25" stroke="url(#avatarGrad)" stroke-width="2" stroke-linecap="round" />
+                  
+                </img>
+              </div>
+              <div class="profile-frame__badge font-mono">
+                <span class="status-pill__dot"></span>
+                <span>S1 Teknik Informatika</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Narrative & Stats -->
+          <div class="about__content reveal">
+            <p class="about__lead">
+              Saya adalah mahasiswa <strong>Teknik Informatika</strong> yang antusias dalam mengeksplorasi bagaimana
+              perangkat lunak yang terstruktur dan sistem tertanam (<em>embedded systems</em>) dapat saling
+              terhubung untuk memecahkan permasalahan nyata.
+            </p>
+            <p class="about__text">
+              Ketertarikan saya mencakup siklus pengembangan teknologi: mulai dari membangun aplikasi web yang responsif
+              dan REST API yang andal, hingga merancang node sensor berbasis mikrokontroler (ESP32/Arduino) dengan
+              protokol MQTT yang terintegrasi ke dashboard real-time.
+            </p>
+            <p class="about__text">
+              Saya percaya bahwa kode terbaik adalah kode yang tidak hanya berjalan dengan baik, tetapi juga mudah
+              dipelihara, terukur, dan memberikan pengalaman pengguna yang intuitif.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat-card glass-card">
+                <span class="stat-card__number text-gradient">3+</span>
+                <span class="stat-card__label">Years of Coding</span>
+              </div>
+              <div class="stat-card glass-card">
+                <span class="stat-card__number text-gradient">3+</span>
+                <span class="stat-card__label">Projects Built</span>
+              </div>
+              <!-- <div class="stat-card glass-card">
+                <span class="stat-card__number text-gradient">2</span>
+                <span class="stat-card__label">Core Tech Domains</span>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag font-mono">02. Technical Skills</span>
+          <h2 class="section-title">Tech Stack &amp; Capabilities</h2>
+          <p class="section-subtitle">
+            Kombinasi bahasa pemrograman, <em>framework</em>, perangkat keras IoT, dan ekosistem pengembangan yang saya gunakan dalam membangun proyek.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Category 1: Software Development -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--blue">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card__title">Programming &amp; Software Dev</h3>
+                <p class="skill-card__desc">Full-stack &amp; system programming</p>
+              </div>
+            </div>
+            <div class="skill-tags font-mono">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">C / C++</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">HTML5 &amp; CSS3</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">MYSQL</span>
+            </div>
+          </article>
+
+          <!-- Category 2: Internet of Things -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--cyan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                  <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                  <path d="M15 2v2"></path>
+                  <path d="M15 20v2"></path>
+                  <path d="M2 15h2"></path>
+                  <path d="M2 9h2"></path>
+                  <path d="M20 15h2"></path>
+                  <path d="M20 9h2"></path>
+                  <path d="M9 2v2"></path>
+                  <path d="M9 20v2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card__title">Internet of Things (IoT)</h3>
+                <p class="skill-card__desc">Embedded systems &amp; telemetry</p>
+              </div>
+            </div>
+            <div class="skill-tags font-mono">
+              <span class="skill-tag">ESP32 / ESP8266</span>
+              <span class="skill-tag">Arduino</span>
+              <!-- <span class="skill-tag">MQTT Protocol</span> -->
+              <span class="skill-tag">Embedded C++</span>
+              <span class="skill-tag">Sensor Integration</span>
+              <!-- <span class="skill-tag">Raspberry Pi</span> -->
+              <!-- <span class="skill-tag">Edge Computing</span> -->
+            </div>
+          </article>
+
+          <!-- Category 4: Tools & Infrastructure -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--indigo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-card__title">Tools &amp; Infrastructure</h3>
+                <p class="skill-card__desc">Workflow, database &amp; deployment</p>
+              </div>
+            </div>
+            <div class="skill-tags font-mono">
+              <span class="skill-tag">Git &amp; GitHub</span>
+              <span class="skill-tag">Neon</span>
+              <span class="skill-tag">Cloudflare</span>
+              <span class="skill-tag">PostgreSQL / SQL</span>
+              <!-- <span class="skill-tag">Firebase</span> -->
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Vercel</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="projects section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag font-mono">03. Featured Projects</span>
+          <h2 class="section-title">Selected Works &amp; Experiments</h2>
+          <p class="section-subtitle">
+            Kumpulan proyek pilihan di bidang Software Development dan Internet of Things (IoT).
+          </p>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="project-filters reveal" role="tablist" aria-label="Filter kategori proyek">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="software" role="tab" aria-selected="false">Software Dev</button>
+          <button class="filter-btn" data-filter="iot" role="tab" aria-selected="false">IoT</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects__grid">
+          <!-- Project 1: IoT -->
+          <article class="project-card glass-card reveal" data-category="iot" data-project-id="smart-env">
+            <div class="project-card__thumb project-card__thumb--iot">
+              <span class="project-badge font-mono">IoT</span>
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                <circle cx="12" cy="12" r="4"></circle>
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Smart Environment &amp; Air Quality Monitor</h3>
+              <p class="project-card__desc">
+                Sistem pemantauan kualitas udara dan suhu ruangan real-time berbasis ESP32 dengan pengiriman data via MQTT ke dashboard web.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>ESP32</span>
+                <span>MQTT</span>
+                <span>C++</span>
+                <span>WebSockets</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="smart-env">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Software Dev -->
+          <article class="project-card glass-card reveal" data-category="software" data-project-id="devtrack-api">
+            <div class="project-card__thumb project-card__thumb--software">
+              <span class="project-badge font-mono">Software Dev</span>
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                <path d="M3 9h18M9 21V9"></path>
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">DevTrack — Project &amp; Sprint Workspace</h3>
+              <p class="project-card__desc">
+                Aplikasi manajemen tugas dan kolaborasi tim mahasiswa dengan autentikasi JWT, papan Kanban interaktif, dan RESTful API terstruktur.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>TypeScript</span>
+                <span>Node.js</span>
+                <span>PostgreSQL</span>
+                <span>REST API</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="devtrack-api">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: IoT -->
+          <article class="project-card glass-card reveal" data-category="iot" data-project-id="rfid-access">
+            <div class="project-card__thumb project-card__thumb--iot">
+              <span class="project-badge font-mono">IoT</span>
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Smart Lab Access &amp; Attendance Node</h3>
+              <p class="project-card__desc">
+                Perangkat kontrol akses laboratorium berbasis RFID dan ESP8266 yang mencatat log kehadiran otomatis ke database cloud secara real-time.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>ESP8266</span>
+                <span>RFID-RC522</span>
+                <span>Firebase</span>
+                <span>Embedded C</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="rfid-access">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Software Dev -->
+          <article class="project-card glass-card reveal" data-category="software" data-project-id="algo-viz">
+            <div class="project-card__thumb project-card__thumb--software">
+              <span class="project-badge font-mono">Software Dev</span>
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"></path>
+              </svg>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Pathfinding &amp; Sorting Algorithm Visualizer</h3>
+              <p class="project-card__desc">
+                Alat bantu belajar interaktif berbasis web untuk memvisualisasikan algoritma A*, Dijkstra, BFS, dan QuickSort secara langkah demi langkah.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>JavaScript</span>
+                <span>HTML5 Canvas</span>
+                <span>CSS Grid</span>
+                <span>Algorithms</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="algo-viz">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE & EDUCATION SECTION -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag font-mono">04. Experience &amp; Education</span>
+          <h2 class="section-title">Academic &amp; Technical Journey</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <!-- Education Column -->
+          <div class="timeline-column reveal">
+            <h3 class="timeline-column__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              <span>Education</span>
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item glass-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-date font-mono">2026 — Present</span>
+                <h4 class="timeline-role">Student Teknik Informatika</h4>
+                <p class="timeline-org">Universitas Trunodjoyo Madura</p>
+                <p class="timeline-desc">
+                  Fokus pada Rekayasa Perangkat Lunak, Pemrograman Web &amp; Backend, Jaringan Komputer, dan Sistem Tertanam (IoT). Aktif dalam proyek riset laboratorium.
+                </p>
+              </div>
+
+              <div class="timeline-item glass-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-date font-mono">2023 — 2026</span>
+                <h4 class="timeline-role">SMKN 1 SUMENEP</h4>
+                <p class="timeline-org">Rekayasa Perangkat Lunak</p>
+                <p class="timeline-desc">
+                  Fokus pada algoritma dan dasar pemograman, Logika dasar, Termux, Pengembangan Web dasar
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Column -->
+          <div class="timeline-column reveal">
+            <h3 class="timeline-column__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <span>Experience &amp; Organization</span>
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item glass-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-date font-mono">2026</span>
+                <h4 class="timeline-role">Intern management</h4>
+                <p class="timeline-org">Kantor Pemerintahan Daerah</p>
+                <p class="timeline-desc">
+                  Terlibat langsung dalam dukungan administrasi perkantoran, pengelolaan dan verifikasi data, dokumentasi kegiatan, serta pendampingan koordinasi program atau layanan publik.
+                </p>
+              </div>
+
+              <!-- <div class="timeline-item glass-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <span class="timeline-date font-mono">2024 — 2025</span>
+                <h4 class="timeline-role">Divisi Riset &amp; Teknologi (Ristek)</h4>
+                <p class="timeline-org">Himpunan Mahasiswa Teknik Informatika</p>
+                <p class="timeline-desc">
+                  Menginisiasi workshop pengembangan web dan IoT untuk anggota himpunan serta berkolaborasi membangun proyek aplikasi internal kampus.
+                </p>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT ME SECTION -->
+    <section id="contact" class="contact section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag font-mono">05. Contact Me</span>
+          <h2 class="section-title">Let's Build Something Together</h2>
+          <p class="section-subtitle">
+            Terbuka untuk peluang magang, proyek kolaborasi Software Development &amp; IoT, atau sekadar berdiskusi seputar teknologi.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact Info Cards -->
+          <div class="contact__info reveal">
+            <button type="button" class="contact-card glass-card" id="copy-email-btn" data-copy="ubaidillahrahmann@gmail.com">
+              <div class="contact-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-card__text">
+                <span class="contact-card__label">Email (Klik untuk salin)</span>
+                <span class="contact-card__value font-mono">ubaidillahrahmann@gmail.com</span>
+              </div>
+            </button>
+
+            <div class="contact-card glass-card">
+              <div class="contact-card__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-card__text">
+                <span class="contact-card__label">Location</span>
+                <span class="contact-card__value">Indonesia (Remote / On-site)</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">
+                GitHub Profile
+              </a>
+              <a href="https://linkedin.com/in/azrya" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">
+                LinkedIn Profile
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contact-form" class="contact-form glass-card reveal" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Nama Lengkap</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Masukkan nama Anda" required />
+                <span class="form-error" id="error-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="nama@email.com" required />
+                <span class="form-error" id="error-email"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subjek</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Kolaborasi Proyek / Magang / Diskusi" required />
+              <span class="form-error" id="error-subject"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Pesan</label>
+              <textarea id="message" name="message" rows="5" class="form-input form-textarea" placeholder="Ceritakan ide atau pesan Anda di sini..." required></textarea>
+              <span class="form-error" id="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        &copy; <span id="current-year"></span> Moh. Ubaidillah Rahman, Built with HTML, CSS &amp; JavaScript.
+      </p>
+      <a href="#home" class="back-to-top font-mono">
+        <span>Back to top</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"></path></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog glass-card">
+      <button type="button" class="modal__close" data-close-modal aria-label="Tutup detail proyek">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <span id="modal-category" class="project-badge font-mono"></span>
+      <h3 id="modal-title" class="modal__title"></h3>
+      <p id="modal-desc" class="modal__desc"></p>
+      <div class="modal__section">
+        <h4 class="modal__subtitle font-mono">Key Highlights</h4>
+        <ul id="modal-highlights" class="modal__list"></ul>
+      </div>
+      <div class="modal__section">
+        <h4 class="modal__subtitle font-mono">Tech Stack</h4>
+        <div id="modal-tags" class="project-card__tags font-mono"></div>
+      </div>
+      <div class="modal__footer">
+        <a id="modal-github" href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+          View on GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
