@@ -487,7 +487,7 @@ svg {
 
 .hero__title {
   font-family: var(--font-heading);
-  font-size: clamp(2.5rem, 5vw, 4.25rem);
+  font-size: clamp(2rem, 5vw, 4.25rem);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.03em;
@@ -561,6 +561,14 @@ svg {
 }
 
 /* Hero Right Visual */
+.hero__content,
+.hero__visual,
+.about__content,
+.contact__info,
+.contact-form {
+  min-width: 0;
+}
+
 .hero__visual {
   position: relative;
   padding: 20px 0;
@@ -733,7 +741,7 @@ svg {
 
 .about__stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 16px;
   margin-top: 28px;
 }
@@ -907,12 +915,20 @@ svg {
 
 .project-card__thumb {
   position: relative;
-  height: 150px;
+  height: 180px;
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   color: rgba(255, 255, 255, 0.85);
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.project-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .project-card__thumb--iot {
@@ -926,12 +942,23 @@ svg {
   position: absolute;
   top: 12px;
   left: 12px;
+  z-index: 2;
   font-size: 0.75rem;
   padding: 4px 10px;
   border-radius: 6px;
-  background: rgba(9, 9, 15, 0.72);
+  background: rgba(9, 9, 15, 0.78);
   border: 1px solid var(--border-subtle);
   color: var(--text-primary);
+}
+
+.project-collab-link {
+  color: var(--accent-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-collab-link:hover {
+  color: var(--accent-purple);
 }
 
 .project-card__body {
@@ -1281,6 +1308,8 @@ svg {
   position: relative;
   width: 100%;
   max-width: 580px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
   padding: 32px;
   z-index: 1;
   transform: translateY(16px);
@@ -1427,6 +1456,7 @@ svg {
   }
 
   .hero__visual {
+    width: 100%;
     max-width: 540px;
     margin: 0 auto;
   }
@@ -1435,6 +1465,12 @@ svg {
 @media (max-width: 767px) {
   .section {
     padding: 72px 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--nav-height) + 28px);
+    padding-bottom: 64px;
   }
 
   .navbar__links,
@@ -1463,6 +1499,45 @@ svg {
 
   .scroll-indicator {
     display: none;
+  }
+
+  .modal__dialog {
+    padding: 24px 20px;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .code-card__body {
+    padding: 16px 14px;
+    font-size: 0.76rem;
+  }
+
+  .contact-card {
+    padding: 16px;
+  }
+
+  .contact-form {
+    padding: 20px 16px;
+  }
+
+  .contact-socials {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 

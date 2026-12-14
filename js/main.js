@@ -10,6 +10,42 @@
      1. PROJECT DETAILS DATA
      ======================================================================== */
   const PROJECTS_DATA = {
+    "smartlab": {
+      category: "Software Dev",
+      title: "SmartLab — Peminjaman Alat",
+      desc: "Aplikasi web manajemen dan peminjaman alat laboratorium berbasis Laravel untuk memudahkan pencatatan inventaris, pengajuan peminjaman, dan pelacakan pengembalian alat.",
+      highlights: [
+        "Sistem pengelolaan inventaris dan ketersediaan alat laboratorium secara terstruktur.",
+        "Alur pengajuan, persetujuan, dan pelacakan pengembalian peminjaman alat.",
+        "Dibangun menggunakan framework Laravel dengan database relasional."
+      ],
+      tags: ["Laravel", "PHP", "MySQL", "Web App"],
+      github: "https://github.com/UbayCloud/SmartLab.git"
+    },
+    "search-engine": {
+      category: "Software Dev",
+      title: "Search Engine",
+      desc: "Proyek mesin pencari web hasil kolaborasi bersama @lyra-cloud (https://github.com/lyra-cloud) untuk pencarian informasi yang cepat dan terstruktur.",
+      highlights: [
+        "Dikembangkan secara kolaboratif bersama github.com/lyra-cloud.",
+        "Fokus pada pencarian kata kunci dan penyajian hasil yang relevan.",
+        "Antarmuka web yang bersih dan responsif."
+      ],
+      tags: ["Search Engine", "Kolaborasi", "Web Dev"],
+      github: "https://github.com/UbayCloud/Search-Engine.git"
+    },
+    "mobil-rc": {
+      category: "IoT",
+      title: "Mobil RC",
+      desc: "Proyek mobil kendali jarak jauh (Remote Control) berbasis mikrokontroler Arduino dengan kontrol motor penggerak dan komunikasi nirkabel.",
+      highlights: [
+        "Integrasi mikrokontroler Arduino dengan modul driver motor dan aktuator.",
+        "Kontrol pergerakan mobil secara nirkabel dan responsif.",
+        "Pemrograman sistem tertanam menggunakan Embedded C++."
+      ],
+      tags: ["Arduino", "Embedded C++", "Motor Driver", "IoT"],
+      github: "https://github.com/UbayCloud/Mobil_RC.git"
+    },
     "smart-env": {
       category: "IoT",
       title: "Smart Environment & Air Quality Monitor",

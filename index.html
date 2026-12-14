@@ -376,128 +376,88 @@
 
         <!-- Projects Grid -->
         <div class="projects__grid">
-          <!-- Project 1: IoT -->
-          <article class="project-card glass-card reveal" data-category="iot" data-project-id="smart-env">
-            <div class="project-card__thumb project-card__thumb--iot">
-              <span class="project-badge font-mono">IoT</span>
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
-                <circle cx="12" cy="12" r="4"></circle>
-              </svg>
+          <!-- Project: SmartLab (Software Dev) -->
+          <article class="project-card glass-card reveal" data-category="software" data-project-id="smartlab">
+            <div class="project-card__thumb project-card__thumb--software">
+              <span class="project-badge font-mono">Software Dev</span>
+              <img src="smartlab-laravel.png" alt="SmartLab Peminjaman Alat" class="project-card__img" loading="lazy" />
             </div>
             <div class="project-card__body">
-              <h3 class="project-card__title">Smart Environment &amp; Air Quality Monitor</h3>
+              <h3 class="project-card__title">SmartLab — Peminjaman Alat</h3>
               <p class="project-card__desc">
-                Sistem pemantauan kualitas udara dan suhu ruangan real-time berbasis ESP32 dengan pengiriman data via MQTT ke dashboard web.
+                Aplikasi web manajemen dan peminjaman alat laboratorium berbasis Laravel untuk pencatatan inventaris, pengajuan peminjaman, dan pelacakan pengembalian.
               </p>
               <div class="project-card__tags font-mono">
-                <span>ESP32</span>
-                <span>MQTT</span>
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Web App</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud/SmartLab.git" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="smartlab">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: Search Engine (Software Dev) -->
+          <article class="project-card glass-card reveal" data-category="software" data-project-id="search-engine">
+            <div class="project-card__thumb project-card__thumb--software">
+              <span class="project-badge font-mono">Software Dev</span>
+              <img src="search-engine.png" alt="Search Engine" class="project-card__img" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Search Engine</h3>
+              <p class="project-card__desc">
+                Proyek mesin pencari web hasil kolaborasi dengan <a href="https://github.com/lyra-cloud" target="_blank" rel="noopener noreferrer" class="project-collab-link">lyra</a> untuk pencarian dan pengindeksan informasi secara cepat.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>Search Engine</span>
+                <span>Kolaborasi</span>
+                <span>Web Dev</span>
+                <span>Python</span>
+                <span>UDF</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/UbayCloud/Search-Engine.git" target="_blank" rel="noopener noreferrer" class="project-link">
+                  GitHub
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                </a>
+                <button type="button" class="project-detail-btn" data-open-modal="search-engine">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: Mobil RC (IoT) -->
+          <article class="project-card glass-card reveal" data-category="iot" data-project-id="mobil-rc">
+            <div class="project-card__thumb project-card__thumb--iot">
+              <span class="project-badge font-mono">IoT</span>
+              <img src="mobil-rc-arduino.png" alt="Mobil RC Arduino" class="project-card__img" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Mobil RC</h3>
+              <p class="project-card__desc">
+                Proyek mobil kendali jarak jauh (Remote Control) berbasis mikrokontroler Arduino dengan kontrol penggerak motor dan komunikasi nirkabel.
+              </p>
+              <div class="project-card__tags font-mono">
+                <span>Arduino</span>
+                <span>Embedded C++</span>
+                <span>Motor Driver</span>
+                <span>IoT</span>
                 <span>C++</span>
-                <span>WebSockets</span>
               </div>
               <div class="project-card__actions">
-                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
+                <a href="https://github.com/UbayCloud/Mobil_RC.git" target="_blank" rel="noopener noreferrer" class="project-link">
                   GitHub
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
                 </a>
-                <button type="button" class="project-detail-btn" data-open-modal="smart-env">Details</button>
+                <button type="button" class="project-detail-btn" data-open-modal="mobil-rc">Details</button>
               </div>
             </div>
           </article>
-
-          <!-- Project 2: Software Dev -->
-          <article class="project-card glass-card reveal" data-category="software" data-project-id="devtrack-api">
-            <div class="project-card__thumb project-card__thumb--software">
-              <span class="project-badge font-mono">Software Dev</span>
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <rect width="18" height="18" x="3" y="3" rx="2"></rect>
-                <path d="M3 9h18M9 21V9"></path>
-              </svg>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">DevTrack — Project &amp; Sprint Workspace</h3>
-              <p class="project-card__desc">
-                Aplikasi manajemen tugas dan kolaborasi tim mahasiswa dengan autentikasi JWT, papan Kanban interaktif, dan RESTful API terstruktur.
-              </p>
-              <div class="project-card__tags font-mono">
-                <span>TypeScript</span>
-                <span>Node.js</span>
-                <span>PostgreSQL</span>
-                <span>REST API</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
-                  GitHub
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                </a>
-                <button type="button" class="project-detail-btn" data-open-modal="devtrack-api">Details</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: IoT -->
-          <article class="project-card glass-card reveal" data-category="iot" data-project-id="rfid-access">
-            <div class="project-card__thumb project-card__thumb--iot">
-              <span class="project-badge font-mono">IoT</span>
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-              </svg>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">Smart Lab Access &amp; Attendance Node</h3>
-              <p class="project-card__desc">
-                Perangkat kontrol akses laboratorium berbasis RFID dan ESP8266 yang mencatat log kehadiran otomatis ke database cloud secara real-time.
-              </p>
-              <div class="project-card__tags font-mono">
-                <span>ESP8266</span>
-                <span>RFID-RC522</span>
-                <span>Firebase</span>
-                <span>Embedded C</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
-                  GitHub
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                </a>
-                <button type="button" class="project-detail-btn" data-open-modal="rfid-access">Details</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 6: Software Dev -->
-          <article class="project-card glass-card reveal" data-category="software" data-project-id="algo-viz">
-            <div class="project-card__thumb project-card__thumb--software">
-              <span class="project-badge font-mono">Software Dev</span>
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <circle cx="18" cy="5" r="3"></circle>
-                <circle cx="6" cy="12" r="3"></circle>
-                <circle cx="18" cy="19" r="3"></circle>
-                <path d="m8.59 13.51 6.83 3.98M15.41 6.51l-6.82 3.98"></path>
-              </svg>
-            </div>
-            <div class="project-card__body">
-              <h3 class="project-card__title">Pathfinding &amp; Sorting Algorithm Visualizer</h3>
-              <p class="project-card__desc">
-                Alat bantu belajar interaktif berbasis web untuk memvisualisasikan algoritma A*, Dijkstra, BFS, dan QuickSort secara langkah demi langkah.
-              </p>
-              <div class="project-card__tags font-mono">
-                <span>JavaScript</span>
-                <span>HTML5 Canvas</span>
-                <span>CSS Grid</span>
-                <span>Algorithms</span>
-              </div>
-              <div class="project-card__actions">
-                <a href="https://github.com/UbayCloud" target="_blank" rel="noopener noreferrer" class="project-link">
-                  GitHub
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                </a>
-                <button type="button" class="project-detail-btn" data-open-modal="algo-viz">Details</button>
-              </div>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -673,7 +633,7 @@
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__copy">
-        &copy; <span id="current-year"></span> Moh. Ubaidillah Rahman, Built with HTML, CSS &amp; JavaScript.
+        &copy; <span id="current-year"></span> Azrya, Built with HTML, CSS &amp; JavaScript.
       </p>
       <a href="#home" class="back-to-top font-mono">
         <span>Back to top</span>
